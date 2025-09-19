@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+python-dotenv
+requests
+fastmcp==2.10.6
+slack-sdk==3.27.1
+requests
+openai
